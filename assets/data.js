@@ -184,12 +184,8 @@ window.SITE = {
       "pos": "center 30%",
       "links": [
         {
-          "label": "See the event",
-          "url": "https://www.eventbrite.ie/e/digital-marketing-professional-networking-share-your-wins-2026-tickets-2003804429991"
-        },
-        {
           "label": "Read the story",
-          "url": "story.html"
+          "url": "story.html#8"
         }
       ],
       "thumb": "images/thumbs/share-your-wins-01-with-plaque.jpg"
@@ -450,10 +446,6 @@ window.SITE = {
         {
           "label": "What it taught me",
           "text": "A community is a brand's strongest channel. People came for each other, and the event simply gave them the reason."
-        },
-        {
-          "label": "And since",
-          "text": "I returned in November to volunteer at Share Your Wins, the community’s year-end networking evening, and received a Certificate of Appreciation from its founder."
         }
       ],
       "teaser": "Helping to run a room is one thing. Next, I was asked to fill one.",
@@ -472,18 +464,6 @@ window.SITE = {
         {
           "img": "images/marketing-in-ireland-05-cake-table.jpg",
           "alt": "Details from the Marketing in Ireland 5th anniversary"
-        },
-        {
-          "img": "images/share-your-wins-04-volunteer-badge.jpg",
-          "alt": "Volunteer badge at Share Your Wins 2026"
-        },
-        {
-          "img": "images/share-your-wins-02-certificate.jpg",
-          "alt": "Certificate of Appreciation from the Marketing in Ireland community"
-        },
-        {
-          "img": "images/share-your-wins-01-with-plaque.jpg",
-          "alt": "At Share Your Wins 2026"
         }
       ]
     },
@@ -538,7 +518,7 @@ window.SITE = {
           "text": "Website messaging and branding for WingLift, SEO and AI search audits of six business websites, and the business case for an upcoming event series."
         }
       ],
-      "teaser": "",
+      "teaser": "In November, I went back to the community where my Dublin network began.",
       "stat": "900",
       "statLabel": "contacts built into HubSpot for outreach",
       "img": "images/iac-linkedin-page.jpg",
@@ -550,6 +530,38 @@ window.SITE = {
         {
           "img": "images/winglift-homepage.jpg",
           "alt": "The WingLift homepage"
+        }
+      ]
+    },
+    {
+      "year": "November 2026",
+      "name": "Share Your Wins",
+      "meta": "Marketing in Ireland, Dublin",
+      "title": "Back with the community, on the event team.",
+      "hook": "Marketing in Ireland closed the year with Share Your Wins, a networking evening at IBAT Dublin with a panel on AI and hiring. I was back on the volunteer team.",
+      "steps": [
+        {
+          "label": "What I worked on",
+          "text": "Helping to set up before doors opened, and supporting the event team through the evening."
+        },
+        {
+          "label": "A recognition",
+          "text": "The community presented me with a Certificate of Appreciation for my volunteering through the year."
+        }
+      ],
+      "teaser": "",
+      "stat": "2",
+      "statLabel": "Marketing in Ireland events supported in 2026",
+      "img": "images/share-your-wins-01-with-plaque.jpg",
+      "pos": "center 30%",
+      "more": [
+        {
+          "img": "images/share-your-wins-02-certificate.jpg",
+          "alt": "Certificate of Appreciation from the Marketing in Ireland community"
+        },
+        {
+          "img": "images/share-your-wins-04-volunteer-badge.jpg",
+          "alt": "Volunteer badge at Share Your Wins 2026"
         }
       ]
     }

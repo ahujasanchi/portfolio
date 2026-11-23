@@ -188,6 +188,8 @@
   /* ---------- My story: one stop at a time ---------- */
   function story() {
     var chapters = D.chapters, i = 0;
+    var wanted = parseInt((window.location.hash || '').slice(1), 10);
+    if (wanted >= 1 && wanted <= chapters.length) { i = wanted - 1; }
     var barEl = $('#sbar'), labelEl = $('#slabel'), cardEl = $('#chapters'), nextEl = $('#next');
     var prevBtn = $('#sprev'), nextBtn = $('#snext'), topEl = $('#story-top');
 
