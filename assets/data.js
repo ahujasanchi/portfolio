@@ -170,6 +170,31 @@ window.SITE = {
       "thumb": "images/thumbs/trinity-sme-business-show-team.jpg"
     },
     {
+      "id": "syw",
+      "cat": "event",
+      "title": "Share Your Wins 2026",
+      "kicker": "Marketing in Ireland · Volunteer · November 2026",
+      "caption": "Back with the Marketing in Ireland community for its year-end networking evening at IBAT Dublin. I volunteered on the event team, and received a Certificate of Appreciation from the founder.",
+      "tags": [
+        "Event delivery",
+        "Community",
+        "Networking"
+      ],
+      "img": "images/share-your-wins-01-with-plaque.jpg",
+      "pos": "center 30%",
+      "links": [
+        {
+          "label": "See the event",
+          "url": "https://www.eventbrite.ie/e/digital-marketing-professional-networking-share-your-wins-2026-tickets-2003804429991"
+        },
+        {
+          "label": "Read the story",
+          "url": "story.html"
+        }
+      ],
+      "thumb": "images/thumbs/share-your-wins-01-with-plaque.jpg"
+    },
+    {
       "id": "mii",
       "cat": "event",
       "title": "Marketing in Ireland turns five",
@@ -425,6 +450,10 @@ window.SITE = {
         {
           "label": "What it taught me",
           "text": "A community is a brand's strongest channel. People came for each other, and the event simply gave them the reason."
+        },
+        {
+          "label": "And since",
+          "text": "I returned in November to volunteer at Share Your Wins, the community’s year-end networking evening, and received a Certificate of Appreciation from its founder."
         }
       ],
       "teaser": "Helping to run a room is one thing. Next, I was asked to fill one.",
@@ -443,6 +472,18 @@ window.SITE = {
         {
           "img": "images/marketing-in-ireland-05-cake-table.jpg",
           "alt": "Details from the Marketing in Ireland 5th anniversary"
+        },
+        {
+          "img": "images/share-your-wins-04-volunteer-badge.jpg",
+          "alt": "Volunteer badge at Share Your Wins 2026"
+        },
+        {
+          "img": "images/share-your-wins-02-certificate.jpg",
+          "alt": "Certificate of Appreciation from the Marketing in Ireland community"
+        },
+        {
+          "img": "images/share-your-wins-01-with-plaque.jpg",
+          "alt": "At Share Your Wins 2026"
         }
       ]
     },
@@ -643,7 +684,7 @@ window.SITE = {
       "lead": "Event marketing from the registration page to the welcome desk.",
       "proof": [
         "Managed event pages and registrations for the Launchy launch event",
-        "Event photography and delivery at the Marketing in Ireland 5th anniversary",
+        "Event photography and delivery for the Marketing in Ireland community, recognised with a Certificate of Appreciation",
         "Guest registration at the IIBA Annual Business Networking event, Trinity College Dublin"
       ],
       "tools": "Eventbrite · Meetup · Sponsor and guest tracking"
