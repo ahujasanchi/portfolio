@@ -49,7 +49,7 @@ window.SITE = {
       "id": "iac",
       "cat": "client",
       "title": "Marketing foundations for a B2B consultancy",
-      "kicker": "Irish AI Consultancy · October 2026 to present",
+      "kicker": "Irish AI Consultancy · October to November 2026",
       "caption": "Four weeks of building the marketing behind a growing AI consultancy: a LinkedIn page, a CRM with around 900 contacts, brand guidelines and a 90-day marketing plan.",
       "tags": [
         "B2B marketing",
@@ -174,13 +174,13 @@ window.SITE = {
       "cat": "event",
       "title": "Share Your Wins 2026",
       "kicker": "Marketing in Ireland · Volunteer · November 2026",
-      "caption": "Back with the Marketing in Ireland community for its year-end networking evening at IBAT Dublin. I volunteered on the event team, and received a Certificate of Appreciation from the founder.",
+      "caption": "Back with the Marketing in Ireland community for its year-end networking evening at IBAT Dublin. I ran the registration desk, and received a Certificate of Appreciation from the founder.",
       "tags": [
         "Event delivery",
         "Community",
         "Networking"
       ],
-      "img": "images/share-your-wins-01-with-plaque.jpg",
+      "img": "images/share-your-wins-05-portrait.jpg",
       "pos": "center 30%",
       "links": [
         {
@@ -188,7 +188,7 @@ window.SITE = {
           "url": "story.html#8"
         }
       ],
-      "thumb": "images/thumbs/share-your-wins-01-with-plaque.jpg"
+      "thumb": "images/thumbs/share-your-wins-05-portrait.jpg"
     },
     {
       "id": "mii",
@@ -507,7 +507,7 @@ window.SITE = {
       "name": "The foundations",
       "meta": "Irish AI Consultancy, Dublin",
       "title": "Building the marketing behind a growing consultancy.",
-      "hook": "Irish AI Consultancy is a young company with deep expertise and ambitious plans. I joined in business development, marketing and events to help build the marketing behind them, and I am still there.",
+      "hook": "Irish AI Consultancy is a young company with deep expertise and ambitious plans. I joined in business development, marketing and events to help build the marketing behind them.",
       "steps": [
         {
           "label": "What I built",
@@ -515,7 +515,7 @@ window.SITE = {
         },
         {
           "label": "And alongside it",
-          "text": "Website messaging and branding for WingLift, SEO and AI search audits of six business websites, and the business case for an upcoming event series."
+          "text": "Website messaging and branding for WingLift, SEO and AI search audits of six business websites, and the business case for a new event series."
         }
       ],
       "teaser": "In November, I went back to the community where my Dublin network began.",
@@ -542,7 +542,7 @@ window.SITE = {
       "steps": [
         {
           "label": "What I worked on",
-          "text": "Helping to set up before doors opened, and supporting the event team through the evening."
+          "text": "Running the registration desk: preparing name badges and lanyards before doors opened, and welcoming guests as they arrived."
         },
         {
           "label": "A recognition",
@@ -552,9 +552,21 @@ window.SITE = {
       "teaser": "",
       "stat": "2",
       "statLabel": "Marketing in Ireland events supported in 2026",
-      "img": "images/share-your-wins-01-with-plaque.jpg",
+      "img": "images/share-your-wins-05-portrait.jpg",
       "pos": "center 30%",
       "more": [
+        {
+          "img": "images/share-your-wins-06-welcoming-guests.jpg",
+          "alt": "Welcoming guests at the registration desk"
+        },
+        {
+          "img": "images/share-your-wins-07-registration-desk.jpg",
+          "alt": "At the registration desk before doors opened"
+        },
+        {
+          "img": "images/share-your-wins-08-photo-moment.jpg",
+          "alt": "Receiving the plaque at Share Your Wins 2026"
+        },
         {
           "img": "images/share-your-wins-02-certificate.jpg",
           "alt": "Certificate of Appreciation from the Marketing in Ireland community"
