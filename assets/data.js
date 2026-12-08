@@ -115,7 +115,7 @@ window.SITE = {
       "cat": "client",
       "title": "The Launchy List",
       "kicker": "Launchy · Newsletter",
-      "caption": "The newsletter I manage for Launchy: 1,064 subscribers after two editions, supported by an AI research workflow I built.",
+      "caption": "The newsletter I managed for Launchy: 1,064 subscribers after two editions, supported by an AI research workflow I built.",
       "tags": [
         "Email",
         "AI automation"
@@ -480,7 +480,7 @@ window.SITE = {
         },
         {
           "label": "What came next",
-          "text": "The Launchy List, a newsletter that has reached 1,064 subscribers in two editions, supported by an AI research workflow I built."
+          "text": "The Launchy List, a newsletter that reached 1,064 subscribers in two editions, supported by an AI research workflow I built."
         }
       ],
       "teaser": "A full room is a good problem to have. The next brief was about building for the long term.",
